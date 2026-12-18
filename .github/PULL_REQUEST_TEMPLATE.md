@@ -1,21 +1,20 @@
-## Purpose
+## What will a user notice?
 
-<!-- What problem does this solve? Link the relevant issue if available. -->
+<!-- Summarize the problem, the change and any related issue. -->
 
-## Changes
+## Reviewer walkthrough
 
-<!-- Describe the behavior that changed and why. -->
+<!-- Describe a short verification path with synthetic inputs. Include expected results. -->
 
-## How to test
+## Evidence
 
-<!-- Give reproducible steps, commands and results. Identify anything left unverified. -->
+<!-- List checks run, outcomes and any gaps in coverage. -->
 
-## Compatibility and rollout
+## Deployment considerations
 
-<!-- Note breaking changes, migrations, configuration changes or rollback steps. -->
+<!-- Identify compatibility risks, upgrade steps, configuration changes and recovery options. -->
 
-## Checklist
+## Before requesting review
 
-- [ ] I reviewed the diff and removed secrets, personal data and confidential examples.
-- [ ] I ran the relevant checks and described the results above.
-- [ ] I updated tests and documentation where needed.
+- [ ] The diff contains only intended files and excludes confidential data and credentials.
+- [ ] The tests and documentation reflect the new behavior where applicable.

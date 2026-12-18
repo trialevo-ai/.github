@@ -1,13 +1,7 @@
-# Changelog
+# Release notes
 
-Record user-visible changes under Unreleased. When publishing a release, move those entries under its version and release date.
+## Next release
 
-## Unreleased
+Group entries by what users can now do, what changed for existing users and what action they need to take. Include migration instructions for incompatible changes.
 
-### Added
-
-### Changed
-
-### Fixed
-
-### Breaking changes
+When shipping, label the section with the release version and date, then start a new section above it.

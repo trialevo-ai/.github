@@ -1,15 +1,15 @@
-# Code of conduct
+# TrialEvo community guidelines
 
-Everyone participating in TrialEvo projects deserves a respectful, welcoming environment. This includes issues, reviews, discussions and other project spaces.
+Everyone who participates in a project should be able to ask questions, disagree and learn without being targeted personally. These expectations apply to project discussions, reviews and events.
 
-- Give constructive feedback about the work. Explain concerns and invite clarification.
-- Respect differences in experience, background and perspective.
-- Protect private information and respect other people's boundaries.
+## In a discussion
 
-Harassment, threats, discrimination, personal attacks and publishing another person's private information without consent are unacceptable.
+Explain the evidence behind your recommendation. Give others space to respond and describe disagreements in terms of the work. Respect requests to stop a conversation or move sensitive details to an appropriate channel.
 
-## Raising a concern
+Harassment, intimidation, discriminatory remarks and sharing personal information without consent have no place in our projects.
 
-Contact a project maintainer or an organization owner privately. If a maintainer is involved, contact another maintainer or owner. Share only the information needed to review the concern. You can also use GitHub's reporting controls for abusive content.
+## If something goes wrong
 
-Maintainers may moderate discussions, remove inappropriate content or restrict participation to protect contributors.
+Reach out privately to a maintainer you trust or to an organization owner. Choose someone outside the incident. Include enough context to locate the interaction while protecting the privacy of those involved. GitHub's reporting tools are also available.
+
+Maintainers may intervene in a discussion, remove harmful material or limit access to protect participants.

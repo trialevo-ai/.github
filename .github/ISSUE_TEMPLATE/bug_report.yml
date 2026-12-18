@@ -1,33 +1,31 @@
 name: Bug report
-description: Report unexpected behavior or a regression
+description: Help maintainers reproduce a problem
 body:
   - type: markdown
     attributes:
       value: |
-        Use synthetic examples only. Exclude credentials, private logs, patient data and confidential documents.
-        [Report security vulnerabilities privately](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md).
+        Use invented data and redact screenshots. Keep tokens, patient records and private documents out of this form.
+        [Send a confidential security report](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Where did you see the problem?
+      description: Give the release or commit and any relevant platform details.
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
-      description: Give the smallest example that reproduces the problem.
+      label: How can a reviewer reproduce it?
+      description: Start with the setup and list the actions in order.
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: result
     attributes:
-      label: Expected behavior
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: Actual behavior
-      description: Include relevant redacted errors and the last working version if known.
+      label: What happened and what did you expect?
+      description: Include a short sanitized error message if available.
     validations:
       required: true
   - type: input
-    id: environment
+    id: regression
     attributes:
-      label: Version and environment
-      description: Include the release or commit, operating system and relevant runtime versions.
+      label: When did this last work?

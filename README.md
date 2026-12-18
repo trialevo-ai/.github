@@ -1,23 +1,17 @@
-# TrialEvo repository template
+# TrialEvo repository defaults
 
-[Create a repository from this template](https://github.com/trialevo-ai/.github/generate)
+[Start a new project](https://github.com/trialevo-ai/.github/generate) · [Contributor guide](CONTRIBUTING.md) · [Security reporting](SECURITY.md) · [Get help](SUPPORT.md)
 
-This repository provides [TrialEvo](https://github.com/trialevo-ai) projects with shared contribution, conduct, support and security guidance, issue forms and a pull request checklist.
+This repository gives TrialEvo teams a common way to report problems, propose changes and review work.
 
-GitHub applies [organization defaults](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) to existing and new repositories that lack their own corresponding files. It does not commit the defaults to those repositories. A project's own issue template directory takes precedence as a set.
+## Choose how to use these files
 
-## Starting a project
+**Follow organization updates.** GitHub displays the shared [community files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) wherever a repository has no local equivalent. A local issue template configuration takes precedence over the shared set.
 
-Choose **Use this template** to copy all files, including this README and the changelog. Copies are independent of future updates here. For projects that should follow future changes, rely on inherited defaults instead of maintaining local copies.
+**Start with a copy.** Choose **Use this template** to include the entire starter kit in a new repository. Your team maintains those copies independently. Remove a local override to resume using the corresponding shared default.
 
-Replace this README with the project name, purpose and intended audience. Include the following information before inviting contributors.
+## Before the first release
 
-- **Getting started** — prerequisites, installation and a minimal example using synthetic data.
-- **Development** — the commands to build, test and check formatting.
-- **Configuration** — required settings with safe example values and instructions for obtaining access.
-- **Support** — the maintainers, supported releases and private reporting channel.
-- **Licensing** — the terms approved for the project. The [upstream notice](THIRD_PARTY_NOTICES.md) covers Microsoft template material only.
+Replace this page with a short explanation of who the project serves and what it does. Walk a new contributor through setup, a synthetic example and the checks they can run locally.
 
-## Community resources
-
-[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
+Document the project owner, supported versions, private support route and approved licensing terms. Record changes that affect users in the [changelog](CHANGELOG.md).

@@ -1,7 +1,13 @@
-# Getting help
+# TrialEvo support
 
-Check the project's README, documentation and release notes. Search existing issues for the same behavior before opening a new one.
+Choose a channel based on what you need to share.
 
-For a reproducible bug or feature request, use the affected project's issue tracker if enabled. Include the release, environment and a minimal synthetic example. If issues are disabled, use the project's support instructions or contact your TrialEvo representative privately.
+| Request | Where to go |
+| --- | --- |
+| Setup or usage question | Check the project guide and release notes. Use a general issue for missing instructions. |
+| Unexpected behavior | Search the issue tracker for the symptoms. Add a reproducible example to a matching report or open a bug report. |
+| New capability | Use a feature request to describe the task and what would improve it. |
+| Access or customer-specific help | Contact your TrialEvo representative through an approved private channel. |
+| Potential security flaw | Follow the [private reporting instructions](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md). |
 
-Use an established private support channel for account access, customer-specific questions and confidential material. Follow the [security reporting process](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md) for suspected vulnerabilities.
+If the tracker is unavailable, follow the support route in the project README. Use synthetic examples in shared discussions and remove identifying details from screenshots.

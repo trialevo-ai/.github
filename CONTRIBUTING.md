@@ -1,17 +1,15 @@
-# Contributing
+# Working on a TrialEvo project
 
-Read the project's README and contribution instructions before starting. Follow the [TrialEvo code of conduct](https://github.com/trialevo-ai/.github/blob/main/CODE_OF_CONDUCT.md).
+Start with the repository README and the [community guidelines](https://github.com/trialevo-ai/.github/blob/main/CODE_OF_CONDUCT.md). If the work changes a public interface or a clinical workflow, discuss the intended outcome with a maintainer before building it.
 
-## Reporting a problem
+## Make the change easy to review
 
-Search existing issues first. If you find a match, add any new reproduction details there. Otherwise, choose the bug report or feature request form where available. Use synthetic examples. Report suspected vulnerabilities [privately](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md).
+Keep one purpose per branch. For a defect, capture the failure with a small synthetic example and turn it into a regression test where possible. For a feature, describe what a user should be able to accomplish.
 
-## Proposing a change
+Use the project's development commands to check your work. Review the files you plan to share for credentials, private data and material you lack permission to distribute.
 
-1. Discuss substantial changes with the maintainers before implementation.
-2. Create a focused branch from the project's default branch. Follow its setup instructions and coding conventions.
-3. Add tests that demonstrate the behavior. Run the relevant checks and update documentation for changed usage.
-4. Review the diff for secrets, personal information and unintended files. Use only material you have permission to contribute.
-5. Open a pull request with the reason for the change, verification steps and any compatibility or migration concerns. Link the relevant issue if one exists.
+## Hand off to a reviewer
 
-Respond to review comments and resolve failing checks before requesting a merge.
+Explain how to verify the change and which checks you ran. Include any remaining uncertainty, changes to configuration and steps needed to upgrade. Link related work so reviewers can follow the decision.
+
+Use the [security channel](https://github.com/trialevo-ai/.github/blob/main/SECURITY.md) for confidential findings.

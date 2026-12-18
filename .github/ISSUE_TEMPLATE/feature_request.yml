@@ -1,23 +1,23 @@
 name: Feature request
-description: Suggest an improvement to functionality or documentation
+description: Describe a change that would help you complete a task
 body:
   - type: markdown
     attributes:
-      value: Use synthetic examples only. Keep private information and security reports out of issues.
+      value: Describe the workflow using fictional examples. Leave out private details.
   - type: textarea
-    id: problem
+    id: task
     attributes:
-      label: What problem are you trying to solve?
+      label: Who needs this and what are they trying to do?
     validations:
       required: true
   - type: textarea
-    id: outcome
+    id: gap
     attributes:
-      label: What would a successful outcome look like?
-      description: Include an example or acceptance criteria.
+      label: Where does the current workflow fall short?
+  - type: textarea
+    id: success
+    attributes:
+      label: How could we verify the improvement?
+      description: Give an example of what should happen after the change.
     validations:
       required: true
-  - type: textarea
-    id: alternatives
-    attributes:
-      label: Alternatives considered
